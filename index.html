@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Cửa hàng demo tối giản với giỏ hàng cập nhật tức thì.">
+    <title>Góc Nhỏ — Cửa hàng demo</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Góc Nhỏ, về đầu trang">
+        <span class="brand-mark" aria-hidden="true">g.</span>
+        <span>góc nhỏ</span>
+      </a>
+      <a class="cart-link" href="#cart" aria-label="Giỏ hàng, số lượng 0">
+        <span aria-hidden="true">Giỏ hàng</span>
+        <span class="cart-count" aria-live="polite">0</span>
+      </a>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <p class="eyebrow">Đồ dùng chọn lọc · Giao hàng toàn quốc</p>
+        <h1 id="hero-title">Những điều nhỏ<br>làm ngày vui hơn.</h1>
+        <p class="hero-copy">Một vài món đồ hữu ích, đẹp vừa đủ và dễ dàng đặt mua.</p>
+        <a class="text-link" href="#products">Khám phá sản phẩm <span aria-hidden="true">↓</span></a>
+        <span class="hero-orbit orbit-one" aria-hidden="true"></span>
+        <span class="hero-orbit orbit-two" aria-hidden="true"></span>
+      </section>
+
+      <section class="shop-section" id="products" aria-labelledby="products-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Bộ sưu tập</p>
+            <h2 id="products-title">Món được yêu thích</h2>
+          </div>
+          <p class="product-total">03 sản phẩm</p>
+        </div>
+        <div class="product-grid" id="product-list" aria-live="polite"></div>
+      </section>
+
+      <section class="cart-note" id="cart" aria-labelledby="cart-title">
+        <div class="cart-note-icon" aria-hidden="true">✳</div>
+        <div>
+          <p class="eyebrow">Giỏ hàng của bạn</p>
+          <h2 id="cart-title">Sẵn sàng cho điều bạn thích.</h2>
+          <p id="cart-summary">Giỏ hàng đang trống. Thêm một món bạn yêu thích nhé.</p>
+        </div>
+        <span class="cart-note-count"><span class="cart-count">0</span> món</span>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand footer-brand" href="#top"><span class="brand-mark" aria-hidden="true">g.</span><span>góc nhỏ</span></a>
+      <p>Đồ tốt, ngày vui. <span>© 2026 Góc Nhỏ Demo</span></p>
+    </footer>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
