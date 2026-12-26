@@ -3,8 +3,9 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Cửa hàng demo tối giản với giỏ hàng cập nhật tức thì.">
-    <title>Góc Nhỏ — Cửa hàng demo</title>
+    <meta name="theme-color" content="#faf9f5">
+    <meta name="description" content="Góc Nhỏ — cửa hàng trực tuyến với những món đồ hữu ích, giá rõ ràng và giỏ hàng dễ dùng.">
+    <title>Góc Nhỏ — Cửa hàng chọn lọc</title>
     <link rel="stylesheet" href="styles.css">
     <script src="app.js" defer></script>
   </head>
@@ -43,11 +44,12 @@
 
       <section class="cart-note" id="cart" aria-labelledby="cart-title">
         <div class="cart-note-icon" aria-hidden="true">✳</div>
-        <div>
+        <div class="cart-content">
           <p class="eyebrow">Giỏ hàng của bạn</p>
           <h2 id="cart-title">Sẵn sàng cho điều bạn thích.</h2>
-          <p id="cart-summary">Giỏ hàng đang trống. Thêm một món bạn yêu thích nhé.</p>
-          <p class="checkout-hint">Ghi chú đơn hàng và địa chỉ giao hàng sẽ được bổ sung ở bước thanh toán.</p>
+          <p id="cart-summary" aria-live="polite">Giỏ hàng đang trống. Thêm một món bạn yêu thích nhé.</p>
+          <div id="cart-items" class="cart-items" aria-label="Sản phẩm trong giỏ"></div>
+          <p class="checkout-hint">Đây là cửa hàng giao diện mẫu. Đơn hàng và thanh toán chưa được xử lý.</p>
         </div>
         <span class="cart-note-count"><span class="cart-count">0</span> món</span>
       </section>
@@ -55,7 +57,7 @@
 
     <footer class="site-footer">
       <a class="brand footer-brand" href="#top"><span class="brand-mark" aria-hidden="true">g.</span><span>góc nhỏ</span></a>
-      <p>Đồ tốt, ngày vui. <span>© 2026 Góc Nhỏ Demo</span></p>
+      <p>Đồ tốt, ngày vui. <span>© 2026 Góc Nhỏ</span></p>
     </footer>
     <div class="toast" id="toast" role="status" aria-live="polite"></div>
   </body>
