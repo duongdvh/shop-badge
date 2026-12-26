@@ -49,7 +49,13 @@ productList.addEventListener('click', (event) => {
   if (!button) return;
   const product = products.find(({ id }) => id === button.dataset.productId);
   if (!product) return;
-  cart.set(product.id, (cart.get(product.id) || 0) + 1);
+  const quantity = (cart.get(product.id) || 0) + 1;
+  cart.set(product.id, quantity);
+  button.textContent = `Đã thêm · ${quantity}`;
+  window.clearTimeout(button.feedbackTimer);
+  button.feedbackTimer = window.setTimeout(() => {
+    if (button.isConnected) button.textContent = 'Thêm vào giỏ';
+  }, 1200);
   updateCart();
   showToast(product.name);
 });
