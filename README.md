@@ -1,4 +1,22 @@
+<p align="right"><a href="./README.md"><img src="https://img.shields.io/badge/VN-Ti%E1%BA%BFng%20Vi%E1%BB%87t-138c78?style=for-the-badge" alt="Tiếng Việt"></a> <a href="./README.en.md"><img src="https://img.shields.io/badge/EN-English-355d91?style=for-the-badge" alt="English"></a></p>
+
 # Shop Badge · Góc Nhỏ
+<p align="center"><strong>Giao diện cửa hàng responsive và giỏ hàng trên trình duyệt.</strong></p>
+
+<p align="center">[Mở website](https://duongdvh.github.io/shop-badge/) · [GitHub](https://github.com/duongdvh/shop-badge)</p>
+
+<p align="center"><img src="docs/images/overview.svg" alt="Shop Badge · Góc Nhỏ — minh họa tính năng" width="880"></p>
+
+<p align="center"><sub>Hình minh họa chức năng, không phải ảnh chụp ứng dụng.</sub></p>
+
+| Điểm nổi bật | Mô tả |
+|---|---|
+| 01 | Giỏ hàng và giá VNĐ |
+| 02 | Responsive trên di động |
+| 03 | HTML, CSS và JavaScript thuần |
+
+---
+
 
 **A clean, responsive storefront built with vanilla HTML, CSS, and JavaScript. | Cửa hàng gọn nhẹ, tương thích điện thoại, làm bằng HTML, CSS và JavaScript thuần.**
 
