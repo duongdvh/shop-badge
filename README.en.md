@@ -1,89 +1,97 @@
-<p align="right"><a href="./README.md"><img src="https://img.shields.io/badge/VN-Ti%E1%BA%BFng%20Vi%E1%BB%87t-138c78?style=for-the-badge" alt="Tiếng Việt"></a> <a href="./README.en.md"><img src="https://img.shields.io/badge/EN-English-355d91?style=for-the-badge" alt="English"></a></p>
+<div align="right">
+  <a href="README.md"><img src="https://img.shields.io/badge/Tiếng_Việt-red" alt="Tiếng Việt"></a>
+  <a href="README.en.md"><img src="https://img.shields.io/badge/English-blue" alt="English"></a>
+</div>
 
 # Shop Badge · Góc Nhỏ
-<p align="center"><strong>A responsive storefront demo with a browser-side shopping cart.</strong></p>
 
-<p align="center">[Open demo](https://duongdvh.github.io/shop-badge/) · [GitHub](https://github.com/duongdvh/shop-badge)</p>
-
-<p align="center"><img src="docs/images/overview.svg" alt="Shop Badge · Góc Nhỏ — illustrative concept" width="880"></p>
-
-<p align="center"><sub>Illustration — not a real application screenshot.</sub></p>
-
-| Highlight | Description |
-|---|---|
-| 01 | Shopping cart and VND prices |
-| 02 | Responsive mobile design |
-| 03 | Vanilla HTML, CSS and JavaScript |
-
----
+Responsive sample storefront with a browser-side shopping cart.
 
 
-A responsive storefront demo with a browser-side shopping cart.
+## Demo
 
-## Features
+<p align="center"><img src="docs/images/overview.svg" width="880" alt="Shop Badge · Góc Nhỏ"></p>
 
-- Shopping cart and VND prices
-- Responsive mobile design
-- Vanilla HTML, CSS and JavaScript
+Concept illustration, not an application screenshot.
 
-## Run
+[Open demo / view releases](https://duongdvh.github.io/shop-badge/)
 
-Open [the demo](https://duongdvh.github.io/shop-badge/).
+## Table of contents
 
-For project-specific architecture and guidance, see [the source README](README.md).
+- [Introduction](#introduction)
+- [Features](#features)
+- [Technology](#technology)
+- [System requirements and installation](#system-requirements-and-installation)
+- [Usage](#usage)
+- [Configuration](#configuration)
+- [Directory structure](#directory-structure)
+- [Testing](#testing)
+- [Roadmap](#roadmap)
+- [Contributing](#contributing)
+- [FAQ](#faq)
+- [License and contact](#license-and-contact)
 
+## Introduction
 
----
-
-## Detailed English guide
-
-## About
-
-Góc Nhỏ is a sample storefront built with vanilla HTML, CSS, and JavaScript. It lists products with VND prices and provides a live shopping cart. No package installation or build step is required.
-
-## Open the site
-
-- **Online:** [Visit Góc Nhỏ](https://duongdvh.github.io/shop-badge/).
-- **Locally:** download or clone this repository and open `index.html` in a browser. You can also use VS Code with Live Server.
+Frontend sample for HTML/CSS/JS learners and storefront UI experiments.
 
 ## Features
 
 - Three sample products with VND prices.
-- Add, increase, decrease, or remove cart items; quantity and subtotal update immediately.
-- Cart contents persist in browser storage across reloads.
-- Responsive layout for mobile and desktop.
-- Product names, descriptions, and prices can be edited in `app.js`.
+- Add, increment/decrement, remove; instant subtotals.
+- Cart persistence across reloads and responsive layout.
 
-This is a browser-only storefront sample. It does not submit orders, process payments, or store data on a server.
+## Technology
 
-## Customize
+HTML, CSS, JavaScript, localStorage.
 
-Edit the `products` array in `app.js` to change product names, categories, prices, and illustrations. Prices are integer VND amounts, such as `189000`. Adjust the layout in `styles.css` and page content in `index.html`.
+## System requirements and installation
 
-## Project files
+Requires a modern browser; no npm or build. For a local HTTP preview, install Git and Python 3, then run:
 
-| File | Purpose |
-|---|---|
-| `index.html` | Storefront structure and cart area |
-| `styles.css` | Responsive presentation |
-| `app.js` | Products, cart behavior, and local persistence |
-| `.github/workflows/deploy-pages.yml` | Automatic GitHub Pages publishing |
+```bash
+git clone https://github.com/duongdvh/shop-badge.git
+cd shop-badge
+python -m http.server 8080
+```
 
+Open http://localhost:8080/. On Windows, use `py -m http.server 8080` if needed.
 
-## Naming and commit conventions
+## Usage
 
-These notes describe the current structure and suggest a consistent approach for new changes; existing file names and history are not automatically renamed or rewritten.
+Select a product, add it, and change the quantity in the cart.
 
-### Naming
+## Configuration
 
-- Keep the `index.html`, `app.js`, and `styles.css` entry points. Prefer JavaScript `camelCase` and kebab-case for new HTML IDs/CSS classes.
-- Prefer descriptive names for new files and folders; use lowercase kebab-case where appropriate, without overriding framework conventions or existing Python/module names. Paths are case-sensitive; update references if a rename is necessary.
-- New branch names may describe their purpose, e.g. `feat/short-description` or `fix/short-description`; keep the existing default branch.
+Edit the `products` array in `app.js` (integer VND prices, e.g. `189000`). Modify `styles.css` and `index.html` as needed.
 
-### Commits
+## Directory structure
 
-Some existing commits use Conventional Commits prefixes. For new work, prefer `type: short description`, e.g. `feat: add image preview`, `fix: handle empty state`, `docs: clarify setup`. Do not rewrite existing history.
+- `index.html`
+- `styles.css`
+- `app.js`
+- `.github/workflows/deploy-pages.yml`
 
-- Keep each commit focused; inspect `git status`, `git diff`, and `git diff --cached`, then run the checks relevant to the change.
-- Never commit secrets, real `.env` files, private data, or unnecessary generated files. Check third-party licenses and retain required notices and attribution.
-- Add a `Co-authored-by: Name <email>` trailer only for a real consenting co-author; do not rewrite shared history. On GitHub use **Commit changes…**, or stage specific files and use `git commit -m "Describe the change"`.
+## Testing
+
+Open the UI on desktop and mobile, exercise the primary flow, inspect console and asset paths.
+
+## Roadmap
+
+[CẦN BỔ SUNG] — official roadmap not confirmed.
+
+## Contributing
+
+Dedicated `CONTRIBUTING.md`: [CẦN BỔ SUNG]. Open an issue or PR, keep the scope focused, verify changes and do not commit tokens or private data.
+
+## FAQ
+
+**Does it process orders or payments?** No. Frontend demo only, without a backend or payment system.
+
+## License and contact
+
+See the terms and scope in the [existing LICENSE](LICENSE). This documentation does not modify licensing or asset rights.
+
+Repository owner / contact: [@duongdvh](https://github.com/duongdvh). Report issues via [Issues](https://github.com/duongdvh/shop-badge/issues).
+
+**Detailed documentation before standardization:** [README.en.md](https://github.com/duongdvh/shop-badge/blob/86c7681560bb7f088df1d98e2c5043c3d5ff5403/README.en.md). Retained for advanced instructions and prior conventions; recheck against current source.

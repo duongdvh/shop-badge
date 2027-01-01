@@ -1,138 +1,97 @@
-<p align="right"><a href="./README.md"><img src="https://img.shields.io/badge/VN-Ti%E1%BA%BFng%20Vi%E1%BB%87t-138c78?style=for-the-badge" alt="Tiếng Việt"></a> <a href="./README.en.md"><img src="https://img.shields.io/badge/EN-English-355d91?style=for-the-badge" alt="English"></a></p>
+<div align="right">
+  <a href="README.md"><img src="https://img.shields.io/badge/Tiếng_Việt-red" alt="Tiếng Việt"></a>
+  <a href="README.en.md"><img src="https://img.shields.io/badge/English-blue" alt="English"></a>
+</div>
 
 # Shop Badge · Góc Nhỏ
-<p align="center"><strong>Giao diện cửa hàng responsive và giỏ hàng trên trình duyệt.</strong></p>
 
-<p align="center">[Mở website](https://duongdvh.github.io/shop-badge/) · [GitHub](https://github.com/duongdvh/shop-badge)</p>
-
-<p align="center"><img src="docs/images/overview.svg" alt="Shop Badge · Góc Nhỏ — minh họa tính năng" width="880"></p>
-
-<p align="center"><sub>Hình minh họa chức năng, không phải ảnh chụp ứng dụng.</sub></p>
-
-| Điểm nổi bật | Mô tả |
-|---|---|
-| 01 | Giỏ hàng và giá VNĐ |
-| 02 | Responsive trên di động |
-| 03 | HTML, CSS và JavaScript thuần |
-
----
+Giao diện cửa hàng mẫu với giỏ hàng lưu trong trình duyệt.
 
 
-**A clean, responsive storefront built with vanilla HTML, CSS, and JavaScript. | Cửa hàng gọn nhẹ, tương thích điện thoại, làm bằng HTML, CSS và JavaScript thuần.**
+## Demo
 
-**Live site / Trang trực tuyến:** [https://duongdvh.github.io/shop-badge/](https://duongdvh.github.io/shop-badge/)
+<p align="center"><img src="docs/images/overview.svg" width="880" alt="Shop Badge · Góc Nhỏ"></p>
 
-**Author / Tác giả:** [Hai Duong (@duongdvh)](https://github.com/duongdvh)
+Minh họa chức năng, không phải ảnh chụp ứng dụng.
 
-<details open>
-<summary><strong>🇻🇳 VN · Giới thiệu và hướng dẫn sử dụng</strong></summary>
+[Mở demo / xem bản phát hành](https://duongdvh.github.io/shop-badge/)
+
+## Mục lục
+
+- [Giới thiệu](#giới-thiệu)
+- [Tính năng chính](#tính-năng-chính)
+- [Công nghệ sử dụng](#công-nghệ-sử-dụng)
+- [Yêu cầu hệ thống và cài đặt](#yêu-cầu-hệ-thống-và-cài-đặt)
+- [Cách dùng](#cách-dùng)
+- [Cấu hình và biến môi trường](#cấu-hình-và-biến-môi-trường)
+- [Cấu trúc thư mục](#cấu-trúc-thư-mục)
+- [Kiểm thử](#kiểm-thử)
+- [Lộ trình](#lộ-trình)
+- [Đóng góp](#đóng-góp)
+- [Câu hỏi thường gặp](#câu-hỏi-thường-gặp)
+- [Giấy phép và liên hệ](#giấy-phép-và-liên-hệ)
 
 ## Giới thiệu
 
-Góc Nhỏ là giao diện cửa hàng mẫu bằng HTML, CSS và JavaScript thuần. Trang có danh sách sản phẩm, giá VNĐ và giỏ hàng cập nhật tức thì. Không cần cài thư viện hoặc chạy bước build.
+Mẫu frontend cho người học HTML/CSS/JS hoặc thử nghiệm giao diện cửa hàng.
 
-## Mở trang
+## Tính năng chính
 
-- **Trực tuyến:** [Mở Góc Nhỏ](https://duongdvh.github.io/shop-badge/).
-- **Trên máy tính:** tải hoặc clone repository, rồi mở `index.html` bằng trình duyệt. Có thể dùng VS Code với Live Server.
+- Danh sách 3 sản phẩm mẫu với giá VND.
+- Thêm, tăng/giảm, xóa giỏ hàng; tính tổng tức thời.
+- Giữ giỏ hàng khi tải lại và responsive.
 
-## Tính năng
+## Công nghệ sử dụng
 
-- Ba sản phẩm mẫu, giá hiển thị bằng VNĐ.
-- Thêm, tăng, giảm hoặc xóa món trong giỏ; số lượng và tạm tính cập nhật ngay.
-- Giỏ hàng được lưu trong bộ nhớ trình duyệt và khôi phục khi tải lại trang.
-- Giao diện responsive cho điện thoại và màn hình lớn.
-- Tên, mô tả, giá sản phẩm có thể chỉnh sửa trong `app.js`.
+HTML, CSS, JavaScript, localStorage.
 
-Đây là giao diện mẫu phía trình duyệt. Trang chưa gửi đơn, xử lý thanh toán hoặc lưu dữ liệu trên máy chủ.
+## Yêu cầu hệ thống và cài đặt
 
-## Tùy chỉnh
+Cần trình duyệt hiện đại. Không cần npm hoặc build. Để thử qua HTTP cục bộ, cài Git và Python 3 rồi chạy:
 
-Sửa mảng `products` trong `app.js` để đổi tên, loại, giá và hình minh họa. Giá là số nguyên VNĐ, ví dụ `189000`. Chỉnh giao diện trong `styles.css` và nội dung trang trong `index.html`.
+```bash
+git clone https://github.com/duongdvh/shop-badge.git
+cd shop-badge
+python -m http.server 8080
+```
 
-## Tệp dự án
+Mở http://localhost:8080/. Windows có thể dùng `py -m http.server 8080`.
 
-| Tệp | Vai trò |
-|---|---|
-| `index.html` | Khung cửa hàng và khu vực giỏ hàng |
-| `styles.css` | Giao diện responsive |
-| `app.js` | Sản phẩm, giỏ hàng và lưu trữ cục bộ |
-| `.github/workflows/deploy-pages.yml` | Tự động xuất bản GitHub Pages |
+## Cách dùng
 
+Chọn sản phẩm, bấm thêm và điều chỉnh số lượng trong giỏ.
 
-## Quy tắc đặt tên và commit
+## Cấu hình và biến môi trường
 
-Những điểm bên dưới ghi nhận cấu trúc hiện có và đề xuất cách thống nhất cho thay đổi mới; không yêu cầu đổi tên tệp hoặc sửa commit cũ.
+Sửa mảng `products` trong `app.js` (giá nguyên VND, ví dụ `189000`). Chỉnh `styles.css` và `index.html` nếu cần.
 
-### Đặt tên
+## Cấu trúc thư mục
 
-- Giữ các điểm vào `index.html`, `app.js`, `styles.css`; với thành phần web mới, ưu tiên biến/hàm JavaScript `camelCase` và `id`/class HTML-CSS `kebab-case`.
-- Với tệp/thư mục mới, ưu tiên tên mô tả rõ, chữ thường và gạch ngang khi phù hợp với loại dự án; không áp dụng máy móc cho tên framework, file Python hoặc những tên đã có. Đường dẫn phân biệt chữ hoa/thường; khi đổi tên cần sửa mọi tham chiếu.
-- Nhánh mới có thể đặt theo mục đích như `feat/mo-ta-ngan` hoặc `fix/mo-ta-ngan`; giữ nguyên nhánh mặc định hiện tại.
+- `index.html`
+- `styles.css`
+- `app.js`
+- `.github/workflows/deploy-pages.yml`
 
-### Commit
+## Kiểm thử
 
-Lịch sử có sử dụng tiền tố kiểu `feat:`, `fix:`, `docs:`. Với commit mới, ưu tiên `loại: mô tả ngắn` bằng tiếng Anh, ví dụ `feat: add image preview`, `fix: handle empty state`, `docs: clarify setup`. Lịch sử cũ không bắt buộc cùng một kiểu.
+Mở giao diện trên desktop và điện thoại, thực hiện luồng chính, kiểm tra console và đường dẫn tệp.
 
-- Chỉ đưa một nhóm thay đổi liên quan vào mỗi commit; kiểm tra `git status`, `git diff`, phần đã chọn bằng `git diff --cached` và chạy kiểm tra phù hợp trước khi commit.
-- Không commit mật khẩu, token, `.env` thật, dữ liệu riêng tư hoặc file sinh không cần thiết. Khi dùng mã/tài nguyên bên ngoài, kiểm tra giấy phép, giữ thông báo bản quyền và ghi nguồn theo yêu cầu.
-- Nếu có đồng tác giả thật sự, chỉ thêm `Co-authored-by: Tên <email>` khi thông tin chính xác và được đồng ý; không sửa tác giả hay viết lại lịch sử đã chia sẻ.
-- Trên GitHub dùng **Commit changes…**; trên máy có thể chọn tệp bằng `git add <đường-dẫn>`, xem `git diff --cached`, rồi dùng `git commit -m "Mô tả thay đổi"`. Đẩy lên nhánh đã chọn và tạo pull request khi cần xem lại.
+## Lộ trình
 
-</details>
+[CẦN BỔ SUNG] — lộ trình chính thức chưa xác nhận.
 
-<details>
-<summary><strong>🇬🇧 EN · English guide</strong></summary>
+## Đóng góp
 
-## About
+Hướng dẫn `CONTRIBUTING.md`: [CẦN BỔ SUNG]. Mở issue hoặc PR, giữ phạm vi nhỏ, kiểm tra thay đổi, không commit token hoặc dữ liệu riêng tư.
 
-Góc Nhỏ is a sample storefront built with vanilla HTML, CSS, and JavaScript. It lists products with VND prices and provides a live shopping cart. No package installation or build step is required.
+## Câu hỏi thường gặp
 
-## Open the site
+**Có thanh toán hoặc gửi đơn hàng không?** Không. Đây là bản mẫu frontend, không có máy chủ hay cổng thanh toán.
 
-- **Online:** [Visit Góc Nhỏ](https://duongdvh.github.io/shop-badge/).
-- **Locally:** download or clone this repository and open `index.html` in a browser. You can also use VS Code with Live Server.
+## Giấy phép và liên hệ
 
-## Features
+Xem điều khoản và phạm vi trong [LICENSE hiện có](LICENSE). Tài liệu này không thay đổi giấy phép hoặc quyền đối với tài nguyên.
 
-- Three sample products with VND prices.
-- Add, increase, decrease, or remove cart items; quantity and subtotal update immediately.
-- Cart contents persist in browser storage across reloads.
-- Responsive layout for mobile and desktop.
-- Product names, descriptions, and prices can be edited in `app.js`.
+Chủ repo / liên hệ: [@duongdvh](https://github.com/duongdvh). Báo lỗi tại [Issues](https://github.com/duongdvh/shop-badge/issues).
 
-This is a browser-only storefront sample. It does not submit orders, process payments, or store data on a server.
-
-## Customize
-
-Edit the `products` array in `app.js` to change product names, categories, prices, and illustrations. Prices are integer VND amounts, such as `189000`. Adjust the layout in `styles.css` and page content in `index.html`.
-
-## Project files
-
-| File | Purpose |
-|---|---|
-| `index.html` | Storefront structure and cart area |
-| `styles.css` | Responsive presentation |
-| `app.js` | Products, cart behavior, and local persistence |
-| `.github/workflows/deploy-pages.yml` | Automatic GitHub Pages publishing |
-
-
-## Naming and commit conventions
-
-These notes describe the current structure and suggest a consistent approach for new changes; existing file names and history are not automatically renamed or rewritten.
-
-### Naming
-
-- Keep the `index.html`, `app.js`, and `styles.css` entry points. Prefer JavaScript `camelCase` and kebab-case for new HTML IDs/CSS classes.
-- Prefer descriptive names for new files and folders; use lowercase kebab-case where appropriate, without overriding framework conventions or existing Python/module names. Paths are case-sensitive; update references if a rename is necessary.
-- New branch names may describe their purpose, e.g. `feat/short-description` or `fix/short-description`; keep the existing default branch.
-
-### Commits
-
-Some existing commits use Conventional Commits prefixes. For new work, prefer `type: short description`, e.g. `feat: add image preview`, `fix: handle empty state`, `docs: clarify setup`. Do not rewrite existing history.
-
-- Keep each commit focused; inspect `git status`, `git diff`, and `git diff --cached`, then run the checks relevant to the change.
-- Never commit secrets, real `.env` files, private data, or unnecessary generated files. Check third-party licenses and retain required notices and attribution.
-- Add a `Co-authored-by: Name <email>` trailer only for a real consenting co-author; do not rewrite shared history. On GitHub use **Commit changes…**, or stage specific files and use `git commit -m "Describe the change"`.
-
-</details>
+**Tài liệu chi tiết trước lần chuẩn hóa:** [README.md](https://github.com/duongdvh/shop-badge/blob/86c7681560bb7f088df1d98e2c5043c3d5ff5403/README.md). Giữ liên kết để tra cứu hướng dẫn nâng cao và quy tắc cũ; kiểm tra lại nếu mã nguồn thay đổi.
