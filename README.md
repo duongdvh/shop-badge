@@ -16,21 +16,6 @@ Minh họa chức năng, không phải ảnh chụp ứng dụng.
 
 [Mở demo / xem bản phát hành](https://duongdvh.github.io/shop-badge/)
 
-## Mục lục
-
-- [Giới thiệu](#giới-thiệu)
-- [Tính năng chính](#tính-năng-chính)
-- [Công nghệ sử dụng](#công-nghệ-sử-dụng)
-- [Yêu cầu hệ thống và cài đặt](#yêu-cầu-hệ-thống-và-cài-đặt)
-- [Cách dùng](#cách-dùng)
-- [Cấu hình và biến môi trường](#cấu-hình-và-biến-môi-trường)
-- [Cấu trúc thư mục](#cấu-trúc-thư-mục)
-- [Kiểm thử](#kiểm-thử)
-- [Lộ trình](#lộ-trình)
-- [Đóng góp](#đóng-góp)
-- [Câu hỏi thường gặp](#câu-hỏi-thường-gặp)
-- [Giấy phép và liên hệ](#giấy-phép-và-liên-hệ)
-
 ## Giới thiệu
 
 Mẫu frontend cho người học HTML/CSS/JS hoặc thử nghiệm giao diện cửa hàng.
